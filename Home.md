@@ -19,10 +19,9 @@ device support for storage and it they will do job queues in a respectable timel
 (mythplugins are in the works, but getting perl working has been as they say in the UK, "A bugger!")
 
 
-
-These builds are for my amusement and testing/learning and no warranty is given or implied. 
-You may ask for a feature or improvement but I may not be able to provide all and may refer you to build your own and test in order for me to implement it first, if its complex.
-It's very likely a DYI/rebuilder will run into a trivial situation they want option X from mythtv and it doesn't work right because I didnt test that, let me know which those you find and I will include/patch those fixes into this with little fuss.
+**These builds are for my amusement and testing/learning and no warranty is given or implied.** 
+*You may ask for a feature or improvement but I may not be able to provide all and may refer you to build your own and test in order for me to implement it first, if its complex.*
+*It's very likely a DYI/rebuilder will run into a trivial situation they want option X from mythtv and it doesn't work right because I didnt test that, let me know which those you find and I will include/patch those fixes into this with little fuss.*
 
 
 
