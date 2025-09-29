@@ -12,6 +12,8 @@ where frontend exits back to shell after it writes to the config.xml, subsequent
 
 ### Fix/remove any hardcoded workarounds, such as chown user 1000:1000 in mythtv.mk or *.sh scripts
 
+***
+
 ### Finish up mythplugins dependencies work
 *perl, then python
 
