@@ -44,3 +44,5 @@ Only the GCC toolchains are known to work, this is a mythtv specific limitation 
 
 
 ***
+Systemd:
+I have tested using this and it works but adds some overhead I don't want included at this time.
