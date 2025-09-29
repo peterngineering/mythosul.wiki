@@ -1,6 +1,6 @@
 Compare how changes might affect binary and lib sizes, with options added/removed. 
 
-*I built more than 100 iterationsbefore I started indexing each buildNUMBER in the results*
+*I built more than 100 iterations before I started indexing each buildNUMBER in the results*
 *These are the smallest sizes I've achieved* But I'm sure I've missed some improvements on squeezing them a bit more*
 *Note adding option: LTO directly to configure in to mythtv/ffmpeg is not currently working for me.*I tested --flto=auto with native building on hosts and it does work, just not here in cross building, but the sizes are not that much smaller.
 
