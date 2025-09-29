@@ -3,8 +3,10 @@
 
 2. is it worth it to keep them separated? By analogy: These are not apples and oranges comparably, but apples and other apples not quite as ripe.
 
-3. Will they need to share a a7 or a53 configuration?
+3. Will they need to share a a7 or a53 configuration? Can i tune to a53 without the rpi2/a7 having issues?
 
 4. What is the greatest downside of combining them?
 
      Possibly test and see if I can tell a difference. The higher cpu freq of rpi3 is going to skew my perceptions on this a lot, so will need some kinda of scientific test I suppose. 
+
+I feel like these are questions builders answered on br/gentoo/lfs and others, decades ago.
