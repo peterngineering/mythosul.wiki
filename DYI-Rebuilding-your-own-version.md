@@ -23,6 +23,7 @@ one shipped with mythosul
 
 
 ***
+***
 
 You can build your own for previous versions as you see fit but you will have to do your own back porting. 
 
@@ -37,3 +38,5 @@ DYI builds should support for all the mythtv options. eg. Rebuilds should suppor
 
 Only the GCC toolchains are known to work, this is a mythtv specific limitation as my trials have shown all other packages upstream seem to build fine with Musl/UCLIBc as well, but YMMV.
 
+
+***
