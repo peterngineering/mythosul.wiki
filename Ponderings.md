@@ -10,3 +10,4 @@
      Possibly test and see if I can tell a difference. The higher cpu freq of rpi3 is going to skew my perceptions on this a lot, so will need some kinda of scientific test I suppose. 
 
 I feel like these are questions builders answered on br/gentoo/lfs and others, decades ago.
+Where will I draw the compromise line with my version of embedded with this?
