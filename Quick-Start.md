@@ -12,7 +12,7 @@ be easier to wait till its installed on the device. Then edit it using editor: n
    _b. Configure your basic audio/video settings at **Setup>SetupWizard** , the default audio will be headphones, change to hdmi if needed.
          For video just leave it on 'OpenGL High Quality'_
 
-   _c. Go to **Setup>Audio>Use Internal Audio Control>Mixer Device** and change the option to **_'software'_**, then save,exit_
+   _c. Go to **Setup>Audio>Use Internal Audio Control>Mixer Device** and change the option to _**'software'**_, then save,exit_
 
    _d. Go to **Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Max Cpus>** and change the option to _**'4'**_, save,exit_
 
