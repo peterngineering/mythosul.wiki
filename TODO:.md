@@ -1,7 +1,3 @@
-### Increase rootfs image size +100M, include rpi3 wifi fw
-
-***
-
 ### Finish up mythplugins dependencies work
 *perl, then python
 
