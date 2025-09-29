@@ -7,7 +7,6 @@ Compare how changes might affect binary and lib sizes, with options added/remove
 ### Current results for Mythtv:
 
 <code>
-$ ls -alSh /usr/bin/myth*
 -rwxr-xr-x    1 root     root        2.3M Sep 29 14:00 /usr/bin/mythfrontend
 -rwxr-xr-x    1 root     root        1.8M Sep 29 14:00 /usr/bin/mythbackend
 -rwxr-xr-x    1 root     root      329.4K Sep 29 14:00 /usr/bin/mythcommflag
@@ -33,7 +32,6 @@ $ ls -alSh /usr/bin/myth*
 </code>
 
 <code>
-$ ls -alSLh /usr/lib/libmyth*.so.*
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61.19.100
 -rwxr-xr-x    1 root     root        6.5M Sep 29 14:00 /usr/lib/libmythtv-35.so.35
@@ -82,7 +80,6 @@ $ ls -alSLh /usr/lib/libmyth*.so.*
 ### Current results for QT:
 
 <code>
-$ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root        4.4M Sep 29 14:00 /usr/lib/libQt5Widgets.so.5
 -rwxr-xr-x    1 root     root        4.4M Sep 29 14:00 /usr/lib/libQt5Widgets.so.5.15
 -rwxr-xr-x    1 root     root        4.4M Sep 29 14:00 /usr/lib/libQt5Widgets.so.5.15.14
@@ -119,8 +116,6 @@ $ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15.14
-
-$ ls -alSLh /usr/lib/qt/plugins/*/*.so
 -rwxr-xr-x    1 root     root      896.1K Sep 29 14:00 /usr/lib/qt/plugins/sqldrivers/libqsqlite.so
 -rwxr-xr-x    1 root     root      141.4K Sep 29 14:00 /usr/lib/qt/plugins/platforms/libqvnc.so
 -rwxr-xr-x    1 root     root      109.4K Sep 29 14:00 /usr/lib/qt/plugins/platforms/libqminimalegl.so
