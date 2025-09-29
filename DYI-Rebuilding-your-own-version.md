@@ -1,4 +1,6 @@
 ## Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.Download/clone the repo.
+***
+***
 ## Extract and enter the top level directory.
 
 
@@ -26,6 +28,8 @@ one shipped with mythosul
 ***
 
 You can build your own for previous versions as you see fit but you will have to do your own back porting. 
+
+***
 
 I started this project from the old stack building on version 28 and worked my way up to fixes35. 
 
