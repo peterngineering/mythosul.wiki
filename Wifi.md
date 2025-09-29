@@ -1,7 +1,10 @@
 To use this with wifi, edit the file:
 
- wpa_supplicant.conf
+/etc/wpa_supplicant.conf
 
+<code>
+ wpa_supplicant.conf
+</code>
 and change to your specific country,ssid/psk
 
 
