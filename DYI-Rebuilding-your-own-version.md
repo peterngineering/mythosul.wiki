@@ -4,10 +4,10 @@
      with Download cache in about an hour, and using very little power.
 
 
-## Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.Download/clone the repo.
+## Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.
 ***
 ***
-## Extract and enter the top level directory.
+## Download/clone this repo. Extract and enter the top level directory.
 
 
 ### To make changes to mythosul; mythtv options or add/remove software in general:
