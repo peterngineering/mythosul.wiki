@@ -1,6 +1,9 @@
- Look up Metadata - Status: Queued 
+ "Look up Metadata - Status: Queued" 
 
-This option should be honored from the mythtv-setup process but it appears to not always apply.
+*This option should be honored from the mythtv-setup process but it appears to not always apply.*
+
+showing up in logs and web status, even though you may have not choose or you may have un-selected that option.  This may be something that is hardcoded into mythtv as a preset for the database templating. TBD
+
 
 I will include a couple scripts soon in:
 
