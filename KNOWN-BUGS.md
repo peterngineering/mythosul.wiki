@@ -4,7 +4,7 @@ This appears to happen often, and using bonjour doesnt seem to help. It may be s
 1. I tested using a prestaged config.xml, no change.
 2. Made sure mythconfigdir is set, no change. I think this applies to the $HOME var needing set first too.
 
-
+Once the frontend writes out the config.xml ip/hostname and UPnP  you wont likely see this specific seg again on subsequent boots.
 
 
 
