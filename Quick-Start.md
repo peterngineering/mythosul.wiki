@@ -2,6 +2,8 @@
 
 *You can login to ssh using:* **mythtv/mythtv**
 
+*If you need Wifi, edit /etc/wpa_supplicant.conf, before you install the sdcard or after, your choice. For some users it will
+be easier to wait till its installed on the device. Then edit it using editor: nano*
 
 1. If using ethernet/dhcp it should start mythfrontend automatic where it will likely prompt you for input to, soon as you do, and before you enter input it will likely find your backend server and write out its UPnP name and IP to /root/.mythtv/config.xml. Then it will seg and exit you back to terminal due to a bug. 
 
