@@ -1,7 +1,5 @@
 To use this with wifi, edit the file:
-
 /etc/wpa_supplicant.conf
-
 <code>
  wpa_supplicant.conf
 </code>
