@@ -119,9 +119,6 @@ $ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15.14
-</code>
-
-<code>
 
 $ ls -alSLh /usr/lib/qt/plugins/*/
 /usr/lib/qt/plugins/bearer/:
@@ -178,5 +175,4 @@ total 949K
 -rwxr-xr-x    1 root     root       53.2K Sep 29 14:00 libqsqlmysql.so
 drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
 drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
-</code>
 </code>
