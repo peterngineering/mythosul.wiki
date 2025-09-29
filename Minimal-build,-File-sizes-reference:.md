@@ -29,7 +29,9 @@ $ ls -alSh /usr/bin/myth*
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythmediaserver
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythpreviewgen
 -rwxr-xr-x    1 root     root       21.4K Sep 29 14:00 /usr/bin/mythjobqueue
+</code>
 
+<code>
 $ ls -alSLh /usr/lib/libmyth*.so.*
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61.19.100
@@ -77,6 +79,7 @@ $ ls -alSLh /usr/lib/libmyth*.so.*
 </code>
 
 ### Current results for QT:
+
 <code>
 $ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root        4.4M Sep 29 14:00 /usr/lib/libQt5Widgets.so.5
@@ -115,7 +118,9 @@ $ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15.14
+</code>
 
+<code>
 $ ls -alSLh /usr/lib/qt/plugins/*/
 /usr/lib/qt/plugins/bearer/:
 total 37K    
@@ -171,4 +176,5 @@ total 949K
 -rwxr-xr-x    1 root     root       53.2K Sep 29 14:00 libqsqlmysql.so
 drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
 drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
 </code>
