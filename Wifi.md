@@ -3,6 +3,7 @@ To use this with wifi, edit the file:
 <code>
  wpa_supplicant.conf
 </code>
+
 and change to your specific country,ssid/psk
 
 
