@@ -5,6 +5,7 @@ Compare how changes might affect binary and lib sizes, with options added/remove
 *Note adding option: LTO directly to configure in to mythtv/ffmpeg is not currently working for me.*I tested --flto=auto with native building on hosts and it does work, just not here in cross building, but the sizes are not that much smaller.
 
 ### Current results for Mythtv:
+
 <code>
 $ ls -alSh /usr/bin/myth*
 -rwxr-xr-x    1 root     root        2.3M Sep 29 14:00 /usr/bin/mythfrontend
@@ -121,6 +122,7 @@ $ ls -alSLh /usr/lib/libQt*.so.*
 </code>
 
 <code>
+
 $ ls -alSLh /usr/lib/qt/plugins/*/
 /usr/lib/qt/plugins/bearer/:
 total 37K    
