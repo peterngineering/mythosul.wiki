@@ -3,6 +3,7 @@
 This option should be honored from the mythtv-setup process but it appears to not always apply.
 
 I will include a couple scripts soon in:
+
          /home/mythtv/bin
 
 that can be used to toggle the settings for this in the database.
