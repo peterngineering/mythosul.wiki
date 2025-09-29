@@ -45,4 +45,13 @@ Only the GCC toolchains are known to work, this is a mythtv specific limitation 
 
 ***
 Systemd:
-I have tested using this and it works but adds some overhead I don't want included at this time.
+I have tested using this and it works but adds some complexity/overhead I don't want included at this time.
+
+***
+NetworkManager:
+For now, It's not that hard to edit one file to use wifi. If you wifi hoping, pretty sure you can just add more entries
+
+***
+My opinion for lean/lite/minimal preferred is that this project is embedded an appliance like, not a full distro. While you can make it a fuller distro at your own option, it will still be based in embedded roots tech. 
+
+ 
