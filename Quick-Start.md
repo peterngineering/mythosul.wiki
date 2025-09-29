@@ -9,13 +9,14 @@ be easier to wait till its installed on the device. Then edit it using editor: n
 
    _a. Reboot now and it should start backup connected to your mythbackend server._
 
-   _b. Configure your basic audio/video settings at Setup>SetupWizard , the default audio will be headphones, change to hdmi if needed.
+   _b. Configure your basic audio/video settings at **Setup>SetupWizard** , the default audio will be headphones, change to hdmi if needed.
          For video just leave it on 'OpenGL High Quality'_
-   _c. Go to Setup>Audio>Use Internal Audio Control>Mixer Device and change the option to 'software', then save,exit_
 
-   _d. Go to Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Max Cpus> and change the option to '4', save,exit_
+   _c. Go to** Setup>Audio>Use Internal Audio Control>Mixer Device** and change the option to 'software', then save,exit_
 
-   _e. Finally, go back to Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Deinterlacer Quality(Double Rate) and change the option to 'Low quality', save,exit_
+   _d. Go to **Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Max Cpus>** and change the option to '4', save,exit_
+
+   _e. Finally, go back in again to **Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Deinterlacer Quality(Double Rate)** and change the option to 'Low quality', save,exit_
 
 
 2. If using [WiFi](https://github.com/peterngineering/mythosul/wiki/Wifi), exit the frontend and edit your wifi settings in /etc/wpa_supplicant.conf
