@@ -1,0 +1,21 @@
+*The default password for root is:* 1234
+*You can login to ssh using:* mythtv/mythtv
+
+
+
+1. If using ethernet/dhcp it should start mythfrontend automatic where it will likely prompt you for input to, soon as you do, and before you enter input it will likely find your backend server and write out its UPnP name and IP to /root/.mythtv/config.xml. Then it will seg and exit you back to terminal due to a bug. 
+
+   _a. Reboot now and it should start backup connected to your mythbackend server._
+   _b. Configure your audio/video settings and test_
+
+
+
+2. If using Wifi, exit the frontend and edit your wifi settings in /etc/wpa_supplicant.conf.
+     [text](url)https://github.com/peterngineering/mythosul/wiki/Wifi
+    _a. You can reboot then or restart the frontend from : sh /etc/init.d/S99mythfrontend start_
+    _b. Once it kicks back to the shell you can reboot or restart the service_
+    _b. Configure your audio/video settings and test_
+
+
+See the wiki for specific tuning of playback profile
+
