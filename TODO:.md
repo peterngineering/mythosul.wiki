@@ -11,6 +11,7 @@ where frontend exits back to shell after it writes to the config.xml, subsequent
 ***
 
 ### Fix/remove any hardcoded workarounds, such as chown user 1000:1000 in mythtv.mk or *.sh scripts
+*Currently when rebuilding it expects build user to have uid=1000
 
 ***
 
