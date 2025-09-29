@@ -5,7 +5,7 @@ Compare how changes might affect binary and lib sizes, with options added/remove
 *Note adding option: LTO directly to configure in to mythtv/ffmpeg is not currently working for me.*I tested --flto=auto with native building on hosts and it does work, just not here in cross building, but the sizes are not that much smaller.
 
 Current results for Mythtv/QT:
-
+<code>
 $ ls -alSh /usr/bin/myth*
 -rwxr-xr-x    1 root     root        2.3M Sep 29 14:00 /usr/bin/mythfrontend
 -rwxr-xr-x    1 root     root        1.8M Sep 29 14:00 /usr/bin/mythbackend
@@ -29,7 +29,9 @@ $ ls -alSh /usr/bin/myth*
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythmediaserver
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythpreviewgen
 -rwxr-xr-x    1 root     root       21.4K Sep 29 14:00 /usr/bin/mythjobqueue
+</code>
 
+<code>
 $ ls -alSLh /usr/lib/libmyth*.so.*
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61.19.100
@@ -74,7 +76,9 @@ $ ls -alSLh /usr/lib/libmyth*.so.*
 -rwxr-xr-x    1 root     root       33.3K Sep 29 14:00 /usr/lib/libmythservicecontracts-35.so.35.0.0
 -rwxr-xr-x    1 root     root       29.2K Sep 29 14:00 /usr/lib/libmythpostproc.so.58
 -rwxr-xr-x    1 root     root       29.2K Sep 29 14:00 /usr/lib/libmythpostproc.so.58.3.100
+</code>
 
+<code>
 $ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root        4.4M Sep 29 14:00 /usr/lib/libQt5Widgets.so.5
 -rwxr-xr-x    1 root     root        4.4M Sep 29 14:00 /usr/lib/libQt5Widgets.so.5.15
@@ -112,7 +116,4 @@ $ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15.14
-
-
-
-
+</code>
