@@ -5,6 +5,7 @@ Compare how changes might affect binary and lib sizes, with options added/remove
 *Note adding option: LTO directly to configure in to mythtv/ffmpeg is not currently working for me.*I tested --flto=auto with native building on hosts and it does work, just not here in cross building, but the sizes are not that much smaller.
 
 ### Current results for Mythtv:
+
 <code>
 $ ls -alSh /usr/bin/myth*
 -rwxr-xr-x    1 root     root        2.3M Sep 29 14:00 /usr/bin/mythfrontend
@@ -29,7 +30,6 @@ $ ls -alSh /usr/bin/myth*
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythmediaserver
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythpreviewgen
 -rwxr-xr-x    1 root     root       21.4K Sep 29 14:00 /usr/bin/mythjobqueue
-
 $ ls -alSLh /usr/lib/libmyth*.so.*
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61.19.100
@@ -115,4 +115,117 @@ $ ls -alSLh /usr/lib/libQt*.so.*
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15
 -rwxr-xr-x    1 root     root       21.3K Sep 29 14:00 /usr/lib/libQt5Concurrent.so.5.15.14
+
+$ ls -alSLh /usr/lib/qt/plugins/*/
+/usr/lib/qt/plugins/bearer/:
+total 37K    
+-rwxr-xr-x    1 root     root       37.2K Sep 29 14:00 libqgenericbearer.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/egldeviceintegrations/:
+total 123K   
+-rwxr-xr-x    1 root     root       65.2K Sep 29 14:00 libqeglfs-kms-integration.so
+-rwxr-xr-x    1 root     root       37.2K Sep 29 14:00 libqeglfs-kms-egldevice-integration.so
+-rwxr-xr-x    1 root     root       21.2K Sep 29 14:00 libqeglfs-emu-integration.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/generic/:
+total 250K   
+-rwxr-xr-x    1 root     root       57.2K Sep 29 14:00 libqevdevtouchplugin.so
+-rwxr-xr-x    1 root     root       45.2K Sep 29 14:00 libqevdevkeyboardplugin.so
+-rwxr-xr-x    1 root     root       41.2K Sep 29 14:00 libqlibinputplugin.so
+-rwxr-xr-x    1 root     root       41.2K Sep 29 14:00 libqtuiotouchplugin.so
+-rwxr-xr-x    1 root     root       33.2K Sep 29 14:00 libqevdevmouseplugin.so
+-rwxr-xr-x    1 root     root       33.2K Sep 29 14:00 libqevdevtabletplugin.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/imageformats/:
+total 52K    
+-rwxr-xr-x    1 root     root       29.2K Sep 29 14:00 libqjpeg.so
+-rwxr-xr-x    1 root     root       21.2K Sep 29 14:00 libqico.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/platforminputcontexts/:
+total 17K    
+-rwxr-xr-x    1 root     root       17.2K Sep 29 14:00 libcomposeplatforminputcontextplugin.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/platforms/:
+total 451K   
+-rwxr-xr-x    1 root     root      141.4K Sep 29 14:00 libqvnc.so
+-rwxr-xr-x    1 root     root      109.4K Sep 29 14:00 libqminimalegl.so
+-rwxr-xr-x    1 root     root      105.4K Sep 29 14:00 libqoffscreen.so
+-rwxr-xr-x    1 root     root       85.4K Sep 29 14:00 libqminimal.so
+-rwxr-xr-x    1 root     root        9.2K Sep 29 14:00 libqeglfs.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/sqldrivers/:
+total 949K   
+-rwxr-xr-x    1 root     root      896.1K Sep 29 14:00 libqsqlite.so
+-rwxr-xr-x    1 root     root       53.2K Sep 29 14:00 libqsqlmysql.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+$ clar
+-sh: clar: not found
+$ ls -alSLh /usr/lib/qt/plugins/*/
+/usr/lib/qt/plugins/bearer/:
+total 37K    
+-rwxr-xr-x    1 root     root       37.2K Sep 29 14:00 libqgenericbearer.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/egldeviceintegrations/:
+total 123K   
+-rwxr-xr-x    1 root     root       65.2K Sep 29 14:00 libqeglfs-kms-integration.so
+-rwxr-xr-x    1 root     root       37.2K Sep 29 14:00 libqeglfs-kms-egldevice-integration.so
+-rwxr-xr-x    1 root     root       21.2K Sep 29 14:00 libqeglfs-emu-integration.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/generic/:
+total 250K   
+-rwxr-xr-x    1 root     root       57.2K Sep 29 14:00 libqevdevtouchplugin.so
+-rwxr-xr-x    1 root     root       45.2K Sep 29 14:00 libqevdevkeyboardplugin.so
+-rwxr-xr-x    1 root     root       41.2K Sep 29 14:00 libqlibinputplugin.so
+-rwxr-xr-x    1 root     root       41.2K Sep 29 14:00 libqtuiotouchplugin.so
+-rwxr-xr-x    1 root     root       33.2K Sep 29 14:00 libqevdevmouseplugin.so
+-rwxr-xr-x    1 root     root       33.2K Sep 29 14:00 libqevdevtabletplugin.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/imageformats/:
+total 52K    
+-rwxr-xr-x    1 root     root       29.2K Sep 29 14:00 libqjpeg.so
+-rwxr-xr-x    1 root     root       21.2K Sep 29 14:00 libqico.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/platforminputcontexts/:
+total 17K    
+-rwxr-xr-x    1 root     root       17.2K Sep 29 14:00 libcomposeplatforminputcontextplugin.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/platforms/:
+total 451K   
+-rwxr-xr-x    1 root     root      141.4K Sep 29 14:00 libqvnc.so
+-rwxr-xr-x    1 root     root      109.4K Sep 29 14:00 libqminimalegl.so
+-rwxr-xr-x    1 root     root      105.4K Sep 29 14:00 libqoffscreen.so
+-rwxr-xr-x    1 root     root       85.4K Sep 29 14:00 libqminimal.so
+-rwxr-xr-x    1 root     root        9.2K Sep 29 14:00 libqeglfs.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
+
+/usr/lib/qt/plugins/sqldrivers/:
+total 949K   
+-rwxr-xr-x    1 root     root      896.1K Sep 29 14:00 libqsqlite.so
+-rwxr-xr-x    1 root     root       53.2K Sep 29 14:00 libqsqlmysql.so
+drwxr-xr-x    2 root     root        1.0K Sep 29 14:00 .
+drwxr-xr-x    9 root     root        1.0K Sep 29 13:29 ..
 </code>
