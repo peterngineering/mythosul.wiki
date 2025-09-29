@@ -12,4 +12,4 @@ I'm guessing i would need to tune for a7 alone and miss out on the -mtune cortex
 
 I feel like these are questions builders answered on br/gentoo/lfs and others, decades ago.
 Where will I draw the compromise line with my version of embedded with this? If i do this, how far will i take this? All the way through
-the rpi5 running with a cortex-a7 kernel?.... Writing this out helps me see the bigger picture, I an already tell that if did cross into this an implement it, my embedded will work like most other full distros, common kernel and userland sharing the least common tuning denominators for compatibility.
+the rpi5 running with a cortex-a7 kernel?.... Writing this out helps me see the bigger picture, I can already tell that if did cross into this an implement it, my embedded will work like most other full distros, common kernel and userland sharing the least common tuning denominators for compatibility.
