@@ -1,4 +1,4 @@
-# Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.Download/clone the repo.
+## Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.Download/clone the repo.
 ## Extract and enter the top level directory.
 
 
