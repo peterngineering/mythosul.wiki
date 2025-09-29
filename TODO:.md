@@ -3,6 +3,9 @@ where frontend exits back to shell after it writes to the config.xml, subsequent
 
 * Remove bonjour from default minimal build if its not helping.
 * Check upstream for possible fixes.
+* Include a legacy service monitor?
+
+*This happens when: using bonjour or not,  running as root/user or using systemd or not.*
 
 
 
