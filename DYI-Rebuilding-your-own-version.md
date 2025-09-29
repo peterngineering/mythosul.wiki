@@ -2,10 +2,10 @@ Download/clone the repo.
 Extract and enter the top level directory.
 Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.
 
-1. To make changes to mythosul; mythtv options or add/remove software in general:
-2. Run 'make raspberrypi2 menuconfig' or make raspberrypi3 menuconfig' 
-3. Run 'make raspberrypi2' or 'make raspberrypi3"
-*afterwards a sdcard.img will appear(if all went well) in the output/images location
+To make changes to mythosul; mythtv options or add/remove software in general:
+1. Run 'make raspberrypi2 menuconfig' or make raspberrypi3 menuconfig' 
+2. Run 'make raspberrypi2' or 'make raspberrypi3"
+3. afterwards a sdcard.img will appear(if all went well) in the output/images location
       *if using dd, dd=./sdcard of=/dev/YOURDEVNAME bs=4M status=progress
          or use your favorite image writer, whatever that may be.
 4. If you like your resulting new customized version, save it by running 'make savedefconfig', this will replace
