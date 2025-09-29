@@ -1,3 +1,7 @@
+### Increase rootfs image size +100M
+
+***
+
 ### Finish up mythplugins dependencies work
 *perl, then python
 
@@ -10,6 +14,11 @@
 
 ### periodically but not that often: retest and/then release a fully loaded build with all mythtv options built in 
   *minimal frontend with plugin support will be the base target, others can rebuild as needed or convince me my why I should include option X in the default
+
+***
+
+
+### add a logcleanup
 
 ***
 
