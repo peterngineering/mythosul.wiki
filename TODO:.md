@@ -1,4 +1,4 @@
-### Increase rootfs image size +100M
+### Increase rootfs image size +100M, include rpi3 wifi fw
 
 ***
 
