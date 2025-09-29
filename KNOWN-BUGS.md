@@ -1,5 +1,18 @@
- "Look up Metadata - Status: Queued" 
+_**### "First Boot/Connection exits mythtv frontend with segfault after it chooses the backend"**_
+This appears to happen often, and using bonjour doesnt seem to help. It may be something to do with UPnP, tbd.
 
+1. I tested using a prestaged config.xml, no change.
+2. Made sure mythconfigdir is set, no change. I think this applies to the $HOME var needing set first too.
+
+
+
+
+
+
+
+
+
+_**### "Look up Metadata - Status: Queued"**_
 *This option should be honored from the mythtv-setup process but it appears to not always apply.*
 
 showing up in logs and web status, even though you may have not choose or you may have un-selected that option.  This may be something that is hardcoded into mythtv as a preset for the database templating. TBD
