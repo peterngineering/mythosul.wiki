@@ -6,7 +6,7 @@
 
 ## Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.
 I advise you rebuild in a clean VM with only whats needed per the recommendations. To match any current 
-hardcoded workaround I may have in, build under the first userid(1000) you create on that host!
+setup closely and any hardcoded workarounds I may have included, build under the first userid(1000) you create on that host!
 
 ***
 ***
