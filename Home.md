@@ -16,7 +16,7 @@ warned that on the older hardware, your job queues could take a VERY LONG TIME t
 a all-in-one setup. For a backend, except for extreme low power uses, I recommend you use a rpi4/5 which has better
 device support for storage and it they will do job queues in a respectable timely manner. 
 
-(mythplugins are in the works, but getting perl working has been as they say in the UK, "A bugger!")
+(mythplugins are in the works, but getting perl working has been, as they say in the UK, "A bugger!")
 
 
 **These builds are for my amusement and testing/learning and no warranty is given or implied.** 
