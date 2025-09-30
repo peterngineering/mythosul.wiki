@@ -19,6 +19,11 @@ where frontend exits back to shell after it writes to the config.xml, subsequent
 
 ***
 
+### Add branch with debug enabled
+rename those configs to:  name_debug_defconfig
+
+***
+
 ### Finish up mythplugins dependencies work
 *perl, then python
 
