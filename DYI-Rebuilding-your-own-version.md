@@ -61,6 +61,7 @@ I have tested using this and it works but adds some complexity/overhead I don't 
 ***
 NetworkManager:
 For now, It's not that hard to edit one file to use wifi. If you wifi hoping, pretty sure you can just add more entries
+for hotspots with mythservers as you need them.
 
 ***
 My opinion for lean/lite/minimal preferred is that this project is embedded an appliance like, not a full distro. While you can make it a fuller distro at your own option, it will still be based in embedded roots tech. 
