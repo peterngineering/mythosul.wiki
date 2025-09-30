@@ -21,16 +21,6 @@
 2. Run 'make raspberrypi2' or 'make raspberrypi3'
 
 3. A 'sdcard.img' file will appear(if all went well) in the output/images location
-***
-***
-**FOR PETE SAKES** Don't overwrite anything by accident, double/triple check your target.
-***
-***
-     _*if using dd;_
-
-         _dd=./sdcard.img of=/dev/YOURDEVNAME bs=4M status=progress_
-
-    _or use your favorite image writer, whatever that may be._
 
 4. If you like your resulting new customized version, save it by running 'make savedefconfig', this will replace the
 one shipped with mythosul
