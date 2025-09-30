@@ -51,7 +51,7 @@ This being said, if your a diehard for version's 33/34 cause your distro only ha
 DYI builds should support for all the mythtv options. eg. Rebuilds should support X/wayland(with the right options chosen)
        Be warned: I have not tested a x11/wayland build. You gonna be exploring.
 
-Only the GCC toolchains are known to work, this is a mythtv specific limitation as my trials have shown all other packages upstream seem to build fine with Musl/UCLIBc as well, but YMMV.
+Only the GCC toolchains are known to work, this is a mythtv specific limitation as my trials have shown all other packages upstream seem to build fine with Musl/ucLIBc as well, I had a little success with other toolchains but it gets deep fast, but YMMV.
 
 
 ***
