@@ -1,11 +1,22 @@
 Download and write the image out to a SD card.
 
-    **FOR PETE SAKES Don't overwrite anything by accident, double/triple check your target.
+ _*if using dd;_
+
+     dd=./sdcard.img of=/dev/YOURDEVNAME bs=4M status=progress
+
+**FOR PETE SAKES Don't overwrite anything by accident, double/triple check your target.
+
+_or use your favorite image writer, whatever that may be._
+
+***
+
 
 
 *The default password for root is:* **1234**
 
 *You can login to ssh using:* **mythtv/mythtv**
+
+***
 
 *If you need Wifi, edit /etc/wpa_supplicant.conf, before you install the sdcard or after, your choice. For some users it will
 be easier to wait till its installed on the device. Then edit it using editor: nano*
