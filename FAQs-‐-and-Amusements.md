@@ -23,7 +23,7 @@ A. I didn't forget them. I have built those and I'm testing them as well, they a
 Q. What about keeping the frontend running,  without using systemd?
 
 A. 
-* Firstly, if it's crashing that much, we should have you run a debug build and look into that.
+* Firstly, if it's crashing the whole frontend that much, we should have you run a debug build and look into that.
 * Then consider that mythtv has a good design where that the the mythfrontend runs sub-processes, so for example when the video playback errors for whatever reason, it should only kill playback and kick you back to the menu. Now if the menu dies too, that's a problem needs resolving and restarting over and over for that doesn't really address issues, and making it easier to restart without addressing issues is not what I prefer.
 
 ***
