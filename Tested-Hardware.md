@@ -19,5 +19,6 @@ Tested/ and NOT Working WELL:
 
 
 I'm hoping for good results when I do test a Rpi02W, which is really a pi3 with half the memory and limited usb.
+If it doesnt work right away that will lead me down the path of memory tuning.
 
 
