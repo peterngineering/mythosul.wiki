@@ -23,7 +23,7 @@
 3. A 'sdcard.img' file will appear(if all went well) in the output/images location
 ***
 ***
-**FOR PETE SAKES** Don't overwrite anything by accident, double/triple check your target before you hit enter.
+**FOR PETE SAKES** Don't overwrite anything by accident, double/triple check your target.
 ***
 ***
      _*if using dd;_
