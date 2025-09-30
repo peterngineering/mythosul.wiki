@@ -31,12 +31,7 @@ one shipped with mythosul
 ***
 
 You can build your own for previous mythtv versions as you see fit but you will have to do your own back porting, if needed.
-
 I started this project from the old stack building on version 28 and worked my way up to fixes35. 
-
-Following upstream just below the dev release is the easiest to maintain in my experiences. 
-
-This being said, if your a diehard for version's 33/34 cause your distro only has version Xyz in its repos, then you can easily make those versions with this kit work for yourself with little effort as only a couple 'gotchas' will get in your way.
 
 DYI builds should support for all the mythtv options. eg. Rebuilds should support X/wayland(with the right options chosen)
        Be warned: I have not tested a x11/wayland build. You gonna be exploring.
