@@ -48,8 +48,8 @@ Following upstream just below the dev release is the easiest to maintain in my e
 
 This being said, if your a diehard for version's 33/34 cause your distro only has version Xyz in its repos, then you can easily make those versions with this kit work for yourself with little effort as only a couple 'gotchas' will get in your way.
 
-DYI builds should support for all the mythtv options. eg. Rebuilds should support X/wayland with the right options chosen)
-   
+DYI builds should support for all the mythtv options. eg. Rebuilds should support X/wayland(with the right options chosen)
+       Be warned: I have not tested a x11/wayland build. You gonna be exploring.
 
 Only the GCC toolchains are known to work, this is a mythtv specific limitation as my trials have shown all other packages upstream seem to build fine with Musl/UCLIBc as well, but YMMV.
 
