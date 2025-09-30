@@ -40,9 +40,7 @@ one shipped with mythosul
 ***
 ***
 
-You can build your own for previous versions as you see fit but you will have to do your own back porting. 
-
-***
+You can build your own for previous mythtv versions as you see fit but you will have to do your own back porting, if needed.
 
 I started this project from the old stack building on version 28 and worked my way up to fixes35. 
 
