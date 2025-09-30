@@ -15,6 +15,10 @@ where frontend exits back to shell after it writes to the config.xml, subsequent
 
 ***
 
+### Configure and build for rpi4
+
+***
+
 ### Finish up mythplugins dependencies work
 *perl, then python
 
@@ -36,7 +40,7 @@ where frontend exits back to shell after it writes to the config.xml, subsequent
 ***
 
 ### Longer Term:
-Test and build rpi4/rpi5 versions
+Configure and build for rpi5
 " " " asus/tinkerboard version
 
 ***
