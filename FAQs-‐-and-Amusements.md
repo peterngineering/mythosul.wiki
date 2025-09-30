@@ -14,7 +14,7 @@ A. OFC you can: See Wiki Section: [DYI](https://github.com/peterngineering/mytho
 
 Q. You seem to have forgotten Systemd and Network Manager, how could you have done this in todays modern world of greatness that has solved all problems, except your's ofc. You do realize its like 2025 do you not?
 
-A. I didn't forget them. I have built those and I'm testing them as well, they are not included in my this embedded build for now. You may rebuild/fork and include them as you see fit See Wiki Section: [Wifi](https://github.com/peterngineering/mythosul/wiki/Wifi)
+A. I didn't forget them. I have built those and I'm testing them as well, they are not included in these embedded builds, for now. You may rebuild/fork and include them as you see fit See Wiki Section: [Wifi](https://github.com/peterngineering/mythosul/wiki/Wifi)
 
 
 ***
