@@ -5,8 +5,10 @@ Tested/Working:
     Rpi3(also includes Rpi02W, RPi3A) Cortex-a53 models
 
 
+***
 
-    Where is the Original Rpi0/0w and older?
+Tested/ and NOT Working WELL:
+    The original RPi0's
     Too slow with only 1 core to work properly with VC4(so far) While it did work with the 
     older stack(omx) with SDTV, the overhead has changed for it with VC4. It's just too tight,
     I dont think any headroom would be left for stressful times even if I did get it working.
