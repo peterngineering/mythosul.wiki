@@ -1,3 +1,6 @@
+***These are not my preferred communications, but I understand some may have 'concerns'.***
+
+
 Q. Uh Mr. Pete. I'm like totally embarrassed for you right now so much. You seem to have built a kit of fossils and such and I don't like how you have built this, you left out the best parts; X and part Y, can I build not build my own REAL version that actually works right with the tools everyone except you 'evidently' expect?
 
 A. OFC you can: See Wiki Section: [DYI](https://github.com/peterngineering/mythosul/wiki/DYI-Rebuilding-your-own-version.)
