@@ -1,5 +1,8 @@
 Download and write the image out to a SD card.
 
+    **FOR PETE SAKES Don't overwrite anything by accident, double/triple check your target.
+
+
 *The default password for root is:* **1234**
 
 *You can login to ssh using:* **mythtv/mythtv**
