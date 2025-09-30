@@ -65,5 +65,7 @@ for hotspots with mythservers as you need them.
 
 ***
 My opinion for lean/lite/minimal preferred is that this project is embedded an appliance like, not a full distro. While you can make it a fuller distro at your own option, it will still be based in embedded roots tech. 
+Don't get me wrong, I like Systemd and NetworkManager but at some point with embedded, consider with low resources, the analogy:
+ they are like convenience store shopping with pennies.
 
  
