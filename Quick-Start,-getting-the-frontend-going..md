@@ -1,3 +1,5 @@
+Download and write the image out to a SD card.
+
 *The default password for root is:* **1234**
 
 *You can login to ssh using:* **mythtv/mythtv**
