@@ -1,5 +1,6 @@
 ### _**"First Boot/Connection exits mythtv frontend with segfault after it chooses the backend"**_
-This appears to happen often, and using bonjour doesnt seem to help. It may be something to do with UPnP, tbd.
+My setup triggers a situation where the frontend exits, sometimes clean, sometimes not, right after 
+the first connection and it populates the config.xml
 
 1. I tested using a prestaged config.xml, no change.
 2. Made sure mythconfigdir is set, no change. I think this applies to the $HOME var needing set first too.
