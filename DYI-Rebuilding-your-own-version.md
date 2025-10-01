@@ -1,4 +1,5 @@
-## Rough estimate build times required for a full rebuild(NOT USING CCACHE), anywhere from 45min to 90min.
+## Rough estimate build times required for a full rebuild(NOT USING CCACHE), anywhere from 45min to 120+min. 
+Depending on the hardware being used.
 
      My Apple M1(UTM Debian12 aarch64 8GBRam/8VCPUs) can build it from scratch,
      with Download cache in about 1-2 hrs, and using very little power.
