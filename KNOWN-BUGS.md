@@ -1,5 +1,5 @@
-### ***"IMPORTANT DEPENDENCY UPDATES WITH CONFIGURATION USAGE:
- My custom naming usage in Config.in/mythtv.mk was not working as I expected, so I will rebuilding with a test change with configure options enabled and then disabled, then I will be then updating all the dependencies selections for those that need external support libraries. This could have been due to my custom naming or to the way br pulls in dependencies, either way, I want to see the external names for libraries and packages in the configs/* as they are in buildroot. So a rebase of that is at the front of the line now, to make sure the configure selections are working as intended."***
+### ***"IMPORTANT DEPENDENCY UPDATES WITH CONFIGURATION USAGE:***"
+ My custom naming usage in Config.in/mythtv.mk was not working as I expected, so I will rebuilding with a test change with configure options enabled and then disabled, then I will be then updating all the dependencies selections for those that need external support libraries. This could have been due to my custom naming or to the way br pulls in dependencies, either way, I want to see the external names for libraries and packages in the configs/* as they are in buildroot. So a rebase of that is at the front of the line now, to make sure the configure selections are working as intended."
 
 ***
 
