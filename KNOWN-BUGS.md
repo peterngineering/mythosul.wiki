@@ -1,6 +1,6 @@
 ### ***"IMPORTANT UPDATES IN PROGRESS DEPENDENCY UPDATES WITH CONFIGURATION USAGE:***"
- My custom naming usage in Config.in/mythtv.mk was used incorrect! The BR_PACKAGE directives are for actual BR_PACKAGES that exist, not
-for custom naming. What matters is that the menu shows the items as intended/matches a reference in foo-package.mk and then foo-package.mk can have or NOT have configure control options within it.  Learning buildroot 101 :). 
+ My custom naming usage in Config.in/mythtv.mk was used incorrect when i used a pre-select option in config.in, that combined with a
+--disable-feature was not working right. I'm still working this and and RTM.
 
 ***
 
