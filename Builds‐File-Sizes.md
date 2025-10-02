@@ -23,7 +23,7 @@ I built more than 100 iterations before I started indexing each buildNUMBER in t
 
 ### Minimal build, File sizes reference(BUILD 38):
 
-### results for Mythtv:
+**Results for Mythtv:**
 
 <code>
 -rwxr-xr-x    1 root     root        2.3M Sep 29 14:00 /usr/bin/mythfrontend
@@ -96,7 +96,7 @@ I built more than 100 iterations before I started indexing each buildNUMBER in t
 -rwxr-xr-x    1 root     root       29.2K Sep 29 14:00 /usr/lib/libmythpostproc.so.58.3.100
 </code>
 
-###results for QT:
+**Results for QT:**
 
 <code>
 -rwxr-xr-x    1 root     root        4.4M Sep 29 14:00 /usr/lib/libQt5Widgets.so.5
