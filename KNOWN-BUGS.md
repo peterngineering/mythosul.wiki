@@ -1,6 +1,4 @@
 ### ***"IMPORTANT UPDATES IN PROGRESS DEPENDENCY UPDATES WITH CONFIGURATION USAGE:***"
- My custom naming usage in Config.in/mythtv.mk was used incorrect when i used a pre-select option in config.in, that combined with a
---disable-feature was not working right. I'm still working this and and RTM.
 
 ***
 
