@@ -8,11 +8,52 @@ I built more than 100 iterations before I started indexing each buildNUMBER in t
 ### Many options Selected Except x11/bindings/few more, File sizes reference(BUILD 39):
 
 **Results for Mythtv:**
-..
+
+<code>
+-rwxr-xr-x 1 root root 2.4M Sep 29 20:42 usr/bin/mythfrontend
+-rwxr-xr-x 1 root root 1.9M Sep 29 20:42 usr/bin/mythbackend
+-rwxr-xr-x 1 root root 330K Sep 29 20:42 usr/bin/mythcommflag
+-rwxr-xr-x 1 root root 310K Sep 29 20:42 usr/bin/mythtranscode
+-rwxr-xr-x 1 root root 274K Sep 29 20:42 usr/bin/mythffmpeg
+-rwxr-xr-x 1 root root 242K Sep 29 20:42 usr/bin/mythtv-setup
+-rwxr-xr-x 1 root root 190K Sep 29 20:42 usr/bin/mythutil
+-rwxr-xr-x 1 root root 146K Sep 29 20:42 usr/bin/mythfilldatabase
+-rwxr-xr-x 1 root root 143K Sep 29 20:42 usr/bin/mythffprobe
+-rwxr-xr-x 1 root root 138K Sep 29 20:42 usr/bin/mythlcdserver
+-rwxr-xr-x 1 root root 130K Sep 29 20:42 usr/bin/mythexternrecorder
+-rwxr-xr-x 1 root root 118K Sep 29 20:42 usr/bin/mythreplex
+-rwxr-xr-x 1 root root  82K Sep 29 20:42 usr/bin/mythwelcome
+-rwxr-xr-x 1 root root  58K Sep 29 20:42 usr/bin/mythshutdown
+-rwxr-xr-x 1 root root  50K Sep 29 20:42 usr/bin/mythmetadatalookup
+-rwxr-xr-x 1 root root  38K Sep 29 20:42 usr/bin/mythavtest
+-rwxr-xr-x 1 root root  38K Sep 29 20:42 usr/bin/mythfilerecorder
+-rwxr-xr-x 1 root root  38K Sep 29 20:42 usr/bin/mythscreenwizard
+-rwxr-xr-x 1 root root  26K Sep 29 20:42 usr/bin/mythccextractor
+-rwxr-xr-x 1 root root  26K Sep 29 20:42 usr/bin/mythmediaserver
+-rwxr-xr-x 1 root root  26K Sep 29 20:42 usr/bin/mythpreviewgen
+-rwxr-xr-x 1 root root  22K Sep 29 20:42 usr/bin/mythjobqueue
+-rwxr-xr-x 1 root root 8.2M Sep 29 20:42 usr/lib/libmythavcodec.so
+-rwxr-xr-x 1 root root 6.6M Sep 29 20:42 usr/lib/libmythtv-35.so
+-rwxr-xr-x 1 root root 2.7M Sep 29 20:42 usr/lib/libmythavfilter.so
+-rwxr-xr-x 1 root root 2.4M Sep 29 20:42 usr/lib/libmythexiv2-0.28.so
+-rwxr-xr-x 1 root root 2.1M Sep 29 20:42 usr/lib/libmythbase-35.so
+-rwxr-xr-x 1 root root 2.0M Sep 29 20:42 usr/lib/libmythavformat.so
+-rwxr-xr-x 1 root root 1.6M Sep 29 20:42 usr/lib/libmythui-35.so
+-rwxr-xr-x 1 root root 878K Sep 29 20:42 usr/lib/libmythmetadata-35.so
+-rwxr-xr-x 1 root root 638K Sep 29 20:42 usr/lib/libmythupnp-35.so
+-rwxr-xr-x 1 root root 450K Sep 29 20:42 usr/lib/libmythavutil.so
+-rwxr-xr-x 1 root root 402K Sep 29 20:42 usr/lib/libmyth-35.so
+-rwxr-xr-x 1 root root 354K Sep 29 20:42 usr/lib/libmythswscale.so
+-rwxr-xr-x 1 root root 150K Sep 29 20:42 usr/lib/libmythprotoserver-35.so
+-rwxr-xr-x 1 root root  74K Sep 29 20:42 usr/lib/libmythswresample.so
+-rwxr-xr-x 1 root root  66K Sep 29 20:42 usr/lib/libmythavdevice.so
+-rwxr-xr-x 1 root root  34K Sep 29 20:42 usr/lib/libmythservicecontracts-35.so
+-rwxr-xr-x 1 root root  30K Sep 29 20:42 usr/lib/libmythpostproc.so
+
 
 **Results for QT:**
-
-
+no changes in qt were made.
+</code>
 
 
 
@@ -48,9 +89,6 @@ I built more than 100 iterations before I started indexing each buildNUMBER in t
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythmediaserver
 -rwxr-xr-x    1 root     root       25.4K Sep 29 14:00 /usr/bin/mythpreviewgen
 -rwxr-xr-x    1 root     root       21.4K Sep 29 14:00 /usr/bin/mythjobqueue
-</code>
-
-<code>
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61
 -rwxr-xr-x    1 root     root        8.2M Sep 29 14:00 /usr/lib/libmythavcodec.so.61.19.100
 -rwxr-xr-x    1 root     root        6.5M Sep 29 14:00 /usr/lib/libmythtv-35.so.35
