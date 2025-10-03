@@ -15,10 +15,6 @@ where frontend exits back to shell after it writes to the config.xml, subsequent
 
 ***
 
-### Configure and build for rpi4
-
-***
-
 ### Add branch with debug enabled
 rename those configs to:  name_debug_defconfig
 
