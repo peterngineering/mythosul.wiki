@@ -32,7 +32,7 @@ be easier to wait till its installed on the device. Then edit it using editor: n
 
    _d. Go to **Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Max Cpus>** and change the option to _**'4'**_, save,exit_
 
-   _e. This step should be optional on rpi4, it uses vc4 with v3d and the higher quality of display is noticeable as well. For rpi3 and especially rpi2 though,  go back in again to **Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Deinterlacer Quality(Double Rate)** and change the option to _**'Low quality'**_, save,exit_
+   _e. Finally,  go back in again to **Setup>Video>Playback>Current Playback Video Profile>OpenGL High Quality>Standard and OpenGL YV12>Deinterlacer Quality(Double Rate)** and change the option to _**'Low quality'. If using the rpi4 you can try 'medium' for this.**_, save,exit_
 
 
 2. If using [WiFi](https://github.com/peterngineering/mythosul/wiki/Wifi), exit the frontend and edit your wifi settings in /etc/wpa_supplicant.conf
