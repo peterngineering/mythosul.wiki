@@ -4,6 +4,9 @@ the first connection and it populates the config.xml. This means you have to reb
 login and start /etc/init.d/S99mythfrontend
 *I want to work this out instead of making a autorestart procedure.*
 
+Sometimes it connects on first boot then you can search and or/input a ip/hostname or it just finds it with UPnP
+and comes right backup. But this isn't typical, most often that first run it exits. I will build with dbus later and see if it makes a difference. A full debug enabled build is slated too, so then i should be able to get full error messages.
+
 1. I tested using a pre-staged config.xml, no change.
 2. Made sure mythconfigdir is set, no change. I think this applies to the $HOME var needing set first too.
 
