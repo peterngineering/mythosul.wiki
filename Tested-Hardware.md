@@ -1,8 +1,11 @@
 FOR NOW: Only working on 32bit capable RPi's
 Tested/Working:
 
-    Rpi2 Quad-Core Cortex-a7 models
-    Rpi3(also includes Rpi02W, RPi3A) Cortex-a53 models
+    Rpi2 "Quad-Core" Cortex-a7 models
+    Rpi3(also includes Rpi02W, RPi3A) all these are Cortex-a53 models
+    Rpi4 a Cortex-a72
+
+
 
 
 ***
