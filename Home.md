@@ -8,8 +8,12 @@ Currently:
 *This is bare bones mythtv v35* 
 
 Many options have not been tested and are still improving with each new build test.
+** I alternate the releases between minimal frontend lite builds to full builds(with whatever is working included)**
+
+
 
 **The default mode is Frontend only startup.**
+
 
 Backend support is included and mariadb is included but comes un-enabled by default. While the backend support is included, be
 warned that on the older hardware, your job queues could take a VERY LONG TIME to FINISH and that can interrupt playback if using
