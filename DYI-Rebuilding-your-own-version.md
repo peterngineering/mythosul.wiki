@@ -16,10 +16,11 @@ Depending on the hardware being used.
 
 
 ### To make changes to mythosul; mythtv options or add/remove software in general:
+*substitute X for version 2/3/4 etc
 
-1. Run 'make raspberrypi2 menuconfig' or make raspberrypi3 menuconfig'
+1. Run 'make raspberrypiX menuconfig'
 
-2. Run 'make raspberrypi2' or 'make raspberrypi3'
+2. Run 'make raspberrypiX' 
 
 3. A 'sdcard.img' file will appear(if all went well) in the output/images location
 
