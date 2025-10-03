@@ -1,12 +1,10 @@
-### ***"IMPORTANT UPDATES IN PROGRESS/ DEPENDENCY UPDATES WITH CONFIGURATION USAGE:***"
-
-***
-
-### _**"First Boot/Connection exits mythtv frontend with segfault after it chooses the backend"**_
+### _**"On First Boot/Connection exits mythtv frontend with segfault after it chooses the backend"**_
 My setup triggers a situation where the frontend exits, sometimes clean, sometimes not, right after 
-the first connection and it populates the config.xml
+the first connection and it populates the config.xml. This means you have to reboot after it does that or
+login and start /etc/init.d/S99mythfrontend
+*I want to work this out instead of making a autorestart procedure.*
 
-1. I tested using a prestaged config.xml, no change.
+1. I tested using a pre-staged config.xml, no change.
 2. Made sure mythconfigdir is set, no change. I think this applies to the $HOME var needing set first too.
 
 Once the frontend writes out the config.xml ip/hostname and UPnP  you wont likely see this specific seg again on subsequent boots.
