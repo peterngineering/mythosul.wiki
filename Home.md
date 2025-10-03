@@ -8,7 +8,8 @@ Currently:
 *This is bare bones mythtv v35* 
 
 Many options have not been tested and are still improving with each new build test.
-** I alternate the releases between minimal frontend lite builds to full builds(with whatever is working included)**
+
+### I alternate the releases; minimal frontend lite builds then to full builds(with whatever is working included)
 
 
 
