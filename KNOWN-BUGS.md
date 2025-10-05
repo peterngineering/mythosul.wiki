@@ -153,5 +153,5 @@ alsactl info
 
 </code>
 
-
+<img width="1885" height="897" alt="tinkerAlsamixer" src="https://github.com/user-attachments/assets/4d57c283-7361-4e08-bbe6-4b300f064e64" />
 
