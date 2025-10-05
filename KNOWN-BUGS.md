@@ -100,6 +100,57 @@ drwxr-xr-x    2 root     root            60 Oct  5 01:50 .
 drwxr-xr-x    4 root     root           220 Oct  5 01:50 ..
 lrwxrwxrwx    1 root     root            12 Oct  5 01:50 platform-ff500000.usb-usb-0:1:1.0 -> ../controlC0
 
+alsactl info
+#
+# Sound card
+#
+- card: 0
+  id: Audio
+  name: USB Audio
+  longname: Generic USB Audio at usb-ff500000.usb-1, high speed
+  driver_name: USB-Audio
+  mixer_name: USB Mixer
+  components: USB0bda:481a
+  controls_count: 15
+  pcm:
+    - stream: PLAYBACK
+      devices:
+        - device: 0
+          id: USB Audio
+          name: USB Audio
+          subdevices:
+            - subdevice: 0
+              name: subdevice #0
+        - device: 1
+          id: USB Audio
+          name: USB Audio #1
+          subdevices:
+            - subdevice: 0
+              name: subdevice #0
+        - device: 2
+          id: USB Audio
+          name: USB Audio #2
+          subdevices:
+            - subdevice: 0
+              name: subdevice #0
+    - stream: CAPTURE
+      devices:
+        - device: 0
+          id: USB Audio
+          name: USB Audio
+          subdevices:
+            - subdevice: 0
+              name: subdevice #0
+        - device: 1
+          id: USB Audio
+          name: USB Audio #1
+          subdevices:
+            - subdevice: 0
+              name: subdevice #0
+
+
+
+
 </code>
 
 
