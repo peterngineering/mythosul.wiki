@@ -33,7 +33,7 @@ that can be used to toggle the settings for this in the database.
 
 
 ### Tinkerboard has no sound,but audio devices present. Comparing to Debian builds.
-
+<code>
 
 $ lsmod
 Module                  Size  Used by    Not tainted
@@ -100,7 +100,7 @@ drwxr-xr-x    2 root     root            60 Oct  5 01:50 .
 drwxr-xr-x    4 root     root           220 Oct  5 01:50 ..
 lrwxrwxrwx    1 root     root            12 Oct  5 01:50 platform-ff500000.usb-usb-0:1:1.0 -> ../controlC0
 
-
+</code>
 
 
 
