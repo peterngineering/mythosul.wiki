@@ -1,10 +1,16 @@
 FOR NOW: Only working on 32bit capable RPi's
-Tested/Working:
+### Tested/Working:
 
     Rpi2 "Quad-Core" Cortex-a7 models
-    Rpi3(also includes Rpi02W, RPi3A) all these are Cortex-a53 models
+    Rpi3(also includes RPI02W RPi3A) all these are Cortex-a53 models. I have not tested a RPI02W, but i assume it will work.
     Rpi4 a Cortex-a72
 
+
+### Testing/Still Working out issues:
+
+    Tinkerboard
+       *DRM & QT Works
+        Mythtv playback works. (Audio is present but not yet working). I have to compare this setup to my tinker debian build to see whats missing.
 
 
 
