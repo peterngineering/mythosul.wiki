@@ -32,6 +32,10 @@ that can be used to toggle the settings for this in the database.
 *ofc a backup of mythconverg will need to be made prior to using.
 
 
+***
+***
+
+
 ### Tinkerboard has no sound,but audio devices present. Comparing to Debian builds.
 <code>
 
