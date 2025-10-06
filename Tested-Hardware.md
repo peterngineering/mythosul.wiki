@@ -1,12 +1,34 @@
 FOR NOW: Only working on 32bit capable RPi's
-### Tested/Working:
+## Tested/Working:
+***
+### Rpi2 "Quad-Core" Cortex-a7 models
 
-    Rpi2 "Quad-Core" Cortex-a7 models
-    Rpi3(also includes RPI02W RPi3A) all these are Cortex-a53 models. I have not tested a RPI02W, but i assume it will work.
-    Rpi4 a Cortex-a72
+***
 
+### Rpi3(also includes RPI02W RPi3A) all these are Cortex-a53 models. I have not tested a RPI02W, but i assume it will work.
+
+***
+
+### Rpi4 a Cortex-a72
+
+***
 
 ### Tinkerboard Cortex-A17 (onboard wifi not included still, but the major usb ones should work)
+<code>
+2025-10-06 17:40:08.182731 I  OpenGL: OpenGL vendor        : Mesa
+2025-10-06 17:40:08.182816 I  OpenGL: OpenGL renderer      : Mali-T760 (Panfrost)
+2025-10-06 17:40:08.182883 I  OpenGL: OpenGL version       : OpenGL ES 3.1 Mesa 24.0.9
+2025-10-06 17:40:08.182942 I  OpenGL: Qt platform          : eglfs
+2025-10-06 17:40:08.183067 I  OpenGL: EGL display          : Yes
+2025-10-06 17:40:08.183138 I  OpenGL: Qt OpenGL module     : OpenGL ES
+2025-10-06 17:40:08.183201 I  OpenGL: Qt OpenGL format     : OpenGLES 3.1
+2025-10-06 17:40:08.183260 I  OpenGL: Qt OpenGL surface    : RGBA: 8:8:8:0 Depth: 0 Stencil: 0
+2025-10-06 17:40:08.183337 I  OpenGL: Max texture size     : 8192
+2025-10-06 17:40:08.183424 I  OpenGL: Shaders              : Vertex,Fragment,Compute
+2025-10-06 17:40:08.183495 I  OpenGL: 16bit framebuffers   : Yes
+2025-10-06 17:40:08.416644 I  OpenGL: Initialised MythRenderOpenGL
+</code>
+
  <img width="670" height="294" alt="mythosu-tinker-build41" src="https://github.com/user-attachments/assets/060abbee-77b8-4e73-8e79-ad9c40e5a261" />
 
 
