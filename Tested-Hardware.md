@@ -4,8 +4,11 @@ FOR NOW: Only working on 32bit capable RPi's
     Rpi2 "Quad-Core" Cortex-a7 models
     Rpi3(also includes RPI02W RPi3A) all these are Cortex-a53 models. I have not tested a RPI02W, but i assume it will work.
     Rpi4 a Cortex-a72
-    Tinkerboard Cortex-A17 (onboard wifi not included still, but the major usb ones should work)
- 
+
+
+### Tinkerboard Cortex-A17 (onboard wifi not included still, but the major usb ones should work)
+ <img width="670" height="294" alt="mythosu-tinker-build41" src="https://github.com/user-attachments/assets/060abbee-77b8-4e73-8e79-ad9c40e5a261" />
+
 
 
 ***
