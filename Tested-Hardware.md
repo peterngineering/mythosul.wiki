@@ -4,20 +4,14 @@ FOR NOW: Only working on 32bit capable RPi's
     Rpi2 "Quad-Core" Cortex-a7 models
     Rpi3(also includes RPI02W RPi3A) all these are Cortex-a53 models. I have not tested a RPI02W, but i assume it will work.
     Rpi4 a Cortex-a72
-
-
-### Testing/Still Working out issues:
-
-    Tinkerboard
-       *DRM & QT Works
-        Mythtv playback works. (Audio is present but not yet working). I have to compare this setup to my tinker debian build to see whats missing.
-
+    Tinkerboard Cortex-A17 (onboard wifi not included still, but the major usb ones should work)
+ 
 
 
 ***
 
 Tested/ and NOT Working WELL:
-    The original RPi0's
+    The original RPi0/0w
     Too slow with only 1 core and half the ram to work properly with VC4(so far) While it did work with the 
     older stack(omx) with SDTV, the overhead has changed for it with VC4. It's just too tight,
     I dont think any headroom would be left for stressful times even if I did get it working.
