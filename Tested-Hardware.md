@@ -6,10 +6,25 @@ FOR NOW: Only working on 32bit capable RPi's
 ***
 
 ### Rpi3(also includes RPI02W RPi3A) all these are Cortex-a53 models. I have not tested a RPI02W, but i assume it will work.
-
 ***
 
 ### Rpi4 a Cortex-a72
+<code>
+2025-10-06 18:37:53.799059 I  OpenGL: OpenGL vendor        : Broadcom
+2025-10-06 18:37:53.799064 I  OpenGL: OpenGL renderer      : V3D 4.2.14
+2025-10-06 18:37:53.799070 I  OpenGL: OpenGL version       : OpenGL ES 3.1 Mesa 24.0.9
+2025-10-06 18:37:53.799076 I  OpenGL: Qt platform          : eglfs
+2025-10-06 18:37:53.799091 I  OpenGL: EGL display          : Yes
+2025-10-06 18:37:53.799096 I  OpenGL: Qt OpenGL module     : OpenGL ES
+2025-10-06 18:37:53.799101 I  OpenGL: Qt OpenGL format     : OpenGLES 3.1
+2025-10-06 18:37:53.799106 I  OpenGL: Qt OpenGL surface    : RGBA: 8:8:8:0 Depth: 0 Stencil: 0
+2025-10-06 18:37:53.799112 I  OpenGL: Max texture size     : 4096
+2025-10-06 18:37:53.799120 I  OpenGL: Shaders              : Vertex,Fragment,Compute
+2025-10-06 18:37:53.799125 I  OpenGL: 16bit framebuffers   : No
+2025-10-06 18:37:53.822657 I  OpenGL: Initialised MythRenderOpenGL
+</code>
+
+<img width="611" height="310" alt="mythosu-rpi4-build41" src="https://github.com/user-attachments/assets/cbfdcedf-8525-4573-8b5b-3698acf624e6" />
 
 ***
 
