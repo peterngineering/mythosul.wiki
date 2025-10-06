@@ -14,6 +14,8 @@ FOR NOW: Only working on 32bit capable RPi's
 ***
 
 ### Tinkerboard Cortex-A17 (onboard wifi not included still, but the major usb ones should work)
+*The tinker build was challenging, but worth the effort, it's fast and looks good!
+
 <code>
 2025-10-06 17:40:08.182731 I  OpenGL: OpenGL vendor        : Mesa
 2025-10-06 17:40:08.182816 I  OpenGL: OpenGL renderer      : Mali-T760 (Panfrost)
