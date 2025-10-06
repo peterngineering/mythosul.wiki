@@ -37,4 +37,4 @@ that can be used to toggle the settings for this in the database.
 
 
 ### Tinkerboard
-*needs onboard wifi added at some point
+*needs onboard wifi added at some point (The onboard wifi has been reported to be notoriously slow, even so, I will include it at some point, till then use a usb type if you need wifi.)
