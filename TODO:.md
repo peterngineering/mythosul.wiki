@@ -1,9 +1,17 @@
+### update the S99mythfronted  script. 
+
+***
+
+### Prepare for transition to NetworkManager and Systemd on all boards except rpi2.
+
+***
+
+
+
 ### Include autologin of root and and/or workaround for the default first connect to mythserver bug:
 where frontend exits back to shell after it writes to the config.xml, subsequent connects after it populates config.xml are normal.
 
-* Remove bonjour from default minimal build if its not helping.
 * Check upstream for possible fixes.
-* Include a legacy service monitor?
 
 *This happens when: using bonjour or not,  running as root/user or using systemd or not.*
 
