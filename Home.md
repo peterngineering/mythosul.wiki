@@ -9,19 +9,16 @@ Currently:
 
 Many options have not been tested and are still improving with each new build test.
 
-### I alternate the releases; minimal frontend lite builds then to full builds(with whatever is working included)
-
-
-
-**The default mode is Frontend only startup.**
-
-
-Backend support is included and mariadb is included but comes un-enabled by default. While the backend support is included, be
+### The default build releases for #build41+ will have most known working mythtv options enabled now for all boards (except the rpi2). 
+*You can still unselect what you don't want and rebuild yourself as an option. Systemd is being tested and will be included for most boards as well, except the rpi2.*
+ 
+### The default mode is Frontend only startup.
+*Backend support is included and mariadb is included but comes un-enabled by default. While the backend support is included, be
 warned that on the older hardware, your job queues could take a VERY LONG TIME to FINISH and that can interrupt playback if using
 a all-in-one setup. For a backend, except for extreme low power uses, I recommend you use a rpi4/5 which has better
-device support for storage and it they will do job queues in a respectable timely manner. 
+device support for storage and it they will do job queues in a respectable timely manner.* 
 
-(mythplugins are in the works, but getting perl working has been, as they say in the UK, "A bugger!")
+**(mythplugins are in the works, but getting perl deps working(in the right order) has been, as they say in the UK, "A bugger!")**
 
 
 **These builds are for my amusement and testing/learning and no warranty is given or implied.** 
