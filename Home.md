@@ -15,8 +15,8 @@ Many options have not been tested and are still improving with each new build te
 ### The default mode is Frontend only startup.
 *Backend support is included and mariadb is included but comes un-enabled by default. While the backend support is included, be
 warned that on the older hardware, your job queues could take a VERY LONG TIME to FINISH and that can interrupt playback if using
-a all-in-one setup. For a backend, except for extreme low power uses, I recommend you use a rpi4/5 which has better
-device support for storage and it they will do job queues in a respectable timely manner.* 
+a all-in-one setup. For a backend, except for extreme low power uses, I recommend you use a rpi4/5 or tinkerboard which has better
+device support for storage and they will do job queues in a respectable timely manner.* 
 
 **(mythplugins are in the works, but getting perl deps working(in the right order) has been, as they say in the UK, "A bugger!")**
 
