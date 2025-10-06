@@ -2,7 +2,8 @@
 Depending on the hardware being used.
 
      My Apple M1(UTM Debian12 aarch64 8GBRam/8VCPUs) can build it from scratch,
-     with Download cache in about 1-2 hrs, and using very little power.
+     with Download cache in about 1-2 hrs, and using very little power. It is quite a bit faster to build for me
+     on my apple m1 than it is for my old x86_64 laptop with ryzen5 6-core. Both are from around 2020/2021.
 
 
 ## Prepare your host per the buildroot minimal requirements guidelines, see their manual for that.
