@@ -36,6 +36,5 @@ that can be used to toggle the settings for this in the database.
 ***
 
 
-### Tinkerboard has no sound,but audio devices present. Comparing to Debian builds.
-*It seems the debian/armbian versions are using a newer kernel and the current I setup going here is missing 
-the 'snd_soc_hdmi_codec' module. Researching more on it.
+### Tinkerboard
+*needs onboard wifi added at some point
