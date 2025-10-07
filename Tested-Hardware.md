@@ -1,11 +1,43 @@
-FOR NOW: Only working on 32bit capable RPi's
 ## Tested/Working:
 ***
 ### Rpi2 "Quad-Core" Cortex-a7 models
+<code>
+2025-10-06 22:25:49.448526 I  OpenGL: OpenGL vendor        : Broadcom
+2025-10-06 22:25:49.448551 I  OpenGL: OpenGL renderer      : VC4 V3D 2.1
+2025-10-06 22:25:49.448577 I  OpenGL: OpenGL version       : OpenGL ES 2.0 Mesa 24.0.9
+2025-10-06 22:25:49.448602 I  OpenGL: Qt platform          : eglfs
+2025-10-06 22:25:49.448658 I  OpenGL: EGL display          : Yes
+2025-10-06 22:25:49.448682 I  OpenGL: Qt OpenGL module     : OpenGL ES
+2025-10-06 22:25:49.448707 I  OpenGL: Qt OpenGL format     : OpenGLES 2.0
+2025-10-06 22:25:49.448730 I  OpenGL: Qt OpenGL surface    : RGBA: 8:8:8:0 Depth: 0 Stencil: 0
+2025-10-06 22:25:49.448757 I  OpenGL: Max texture size     : 2048
+2025-10-06 22:25:49.448792 I  OpenGL: Shaders              : Vertex,Fragment
+2025-10-06 22:25:49.448817 I  OpenGL: 16bit framebuffers   : No
+2025-10-06 22:25:49.614965 I  OpenGL: Initialised MythRenderOpenGL
+</code>
+<img width="599" height="287" alt="mythosul-rpi2-build41" src="https://github.com/user-attachments/assets/230d2790-99b2-4d82-a753-068b96ba77dc" />
 
 ***
 
 ### Rpi3(also includes RPI02W RPi3A) all these are Cortex-a53 models. I have not tested a RPI02W, but i assume it will work.
+<code>
+2025-10-06 20:30:59.794001 I  OpenGL: OpenGL vendor        : Broadcom
+2025-10-06 20:30:59.794010 I  OpenGL: OpenGL renderer      : VC4 V3D 2.1
+2025-10-06 20:30:59.794019 I  OpenGL: OpenGL version       : OpenGL ES 2.0 Mesa 24.0.9
+2025-10-06 20:30:59.794034 I  OpenGL: Qt platform          : eglfs
+2025-10-06 20:30:59.794077 I  OpenGL: EGL display          : Yes
+2025-10-06 20:30:59.794085 I  OpenGL: Qt OpenGL module     : OpenGL ES
+2025-10-06 20:30:59.794095 I  OpenGL: Qt OpenGL format     : OpenGLES 2.0
+2025-10-06 20:30:59.794105 I  OpenGL: Qt OpenGL surface    : RGBA: 8:8:8:0 Depth: 0 Stencil: 0
+2025-10-06 20:30:59.794114 I  OpenGL: Max texture size     : 2048
+2025-10-06 20:30:59.794132 I  OpenGL: Shaders              : Vertex,Fragment
+2025-10-06 20:30:59.794141 I  OpenGL: 16bit framebuffers   : No
+2025-10-06 20:30:59.852373 I  OpenGL: Initialised MythRenderOpenGL
+</code>
+
+<img width="654" height="300" alt="mythosul-rpi3-build41" src="https://github.com/user-attachments/assets/6a59356a-6887-44c2-8605-c7036e0fa64c" />
+
+
 ***
 
 ### Rpi4 a Cortex-a72
