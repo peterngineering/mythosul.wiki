@@ -10,7 +10,8 @@ Currently:
 Many options have not been tested and are still improving with each new build test.
 
 ### The default build releases for #build41+ will have most known working mythtv options enabled now for all boards (except the rpi2). 
-*You can still unselect what you don't want and rebuild yourself as an option. Systemd is being tested and will be included for most boards as well, except the rpi2.*
+*You can still unselect what you don't want and rebuild yourself as an option. Systemd is being tested and will be included in the future
+ for most boards as well, except the rpi2 will be held back for a bit.*
  
 ### The default mode is Frontend only startup.
 *Backend support is included and mariadb is included but comes un-enabled by default. While the backend support is included, be
