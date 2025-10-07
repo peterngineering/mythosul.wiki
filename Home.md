@@ -5,7 +5,7 @@ What is mythosul?
 MythTV OS UltraLite
 
 Currently: 
-*This is bare bones mythtv v35* 
+*This is bare bones mythtv v35, expanding with each new build* 
 
 Many options have not been tested and are still improving with each new build test.
 
