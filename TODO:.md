@@ -1,4 +1,4 @@
-### update the S99mythfronted  script. 
+### Probably need to add TZDATA to use this as a backend, haven't tried it yet, but will add it as needed.
 
 ***
 
