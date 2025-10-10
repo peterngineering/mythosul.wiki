@@ -19,10 +19,10 @@ Once the frontend writes out the config.xml ip/hostname and UPnP  you wont likel
 
 
 ### _**"Look up Metadata - Status: Queued"**_
-*This option should be honored from the mythtv-setup process but it appears to not always apply.*
+*This option should be honored from the mythtv-setup process but it appears to 'not always' apply.*
 
-showing up in logs and web status, even though you may have not choose or you may have un-selected that option once, but if you go
-back and then re-check it a second time, it will likely stick!
+Sometimes it works on the first tick, but other installs it hasn't alway been consistent. If it seems your metadata queue is building up and
+you un-selected it, just go back in mythtv websetup and then re-check ,it will likely stick then!
 
 
 ***
