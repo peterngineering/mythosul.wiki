@@ -19,10 +19,12 @@ Once the frontend writes out the config.xml ip/hostname and UPnP  you wont likel
 
 
 ### _**"Look up Metadata - Status: Queued"**_
-*This option should be honored from the mythtv-setup process but it appears to 'not always' apply.*
-
-Sometimes it works on the first tick, but other installs it hasn't alway been consistent. If it seems your metadata queue is building up and
-you un-selected it, just go back in mythtv websetup and then re-check ,it will likely stick then!
+*This option should be honored from the mythtv-setup process but it appears to not apply to the 'default template' or system side.
+To have it auto-deselected for new recordings, a easy way is to update your 'default template' in the web interface of the server backend:
+<code>
+http://mythtv-server_ip:6544/dashboard/recrules
+</code>
+Then choose 'default' as your template when scheduling new recordings, this rule will apply to new recordings then.
 
 
 ***
