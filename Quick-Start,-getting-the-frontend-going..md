@@ -12,9 +12,12 @@ _or use your favorite image writer, whatever that may be._
 
 
 
-*The default password for root is:* **1234**
+* The default password for root is:* **1234**
 
-*You can login to ssh using:* **mythtv/mythtv**
+* You can login to ssh using:* **mythtv/mythtv**
+
+**RECOMMEND CHANGING BOTH OF THESE during/at your first install.
+
 
 ***
 
