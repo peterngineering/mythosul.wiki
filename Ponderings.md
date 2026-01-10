@@ -1,1 +1,2 @@
-Done/Decided: I considered combining the rpi2/rpi3 builds,but for now I'll keep them separated, even though its a little more work sync'ing them.
+Done/Decided: I added the rpi zero/w (original versions) back to the lineup. They are useful still for ultra low power backends, if you
+configure them properly.
