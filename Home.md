@@ -5,8 +5,8 @@ What is mythosul?
 A 32bit MythTV OS UltraLite Embedded Appliance.
 
 Currently: 
-* This is intended to be used like and appliance not as a full OS with a compiler and continuous packaging updates.
-   When your toaster works, does it need firmware updates that often? A solid embedded appliance OS/Apps does not either!
+* This is intended to be used like an appliance not as a full OS with a compiler and continuous packaging updates.
+   When your toaster works, does it need firmware updates that often? Obviously this is more complex than toasters but a solid embedded appliance OS/Apps does not either!
    An desktop or server OS has it's uses as do appliance types, don't confuse them. 
 
 *This is a very minimalist but low resource usage 'mythtv v35 & os',(no plugins yet), but expanding mythtv options with each new build* 
