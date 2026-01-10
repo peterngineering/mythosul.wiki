@@ -1,11 +1,9 @@
-* Rpi4 Cortex-a72
+
 * Rpi5 Cortex-a73
 
+Also planned Future Testing:
 
-
-Planned Future Testing:
-
-* Tinkerboard
+* Newer model Tinkerboards
 * Generic x86_64
 * QEMU 
 
