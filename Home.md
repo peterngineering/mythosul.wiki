@@ -2,6 +2,7 @@
   - Conversion to systemd/network manager.
   - Cleanup, and complete re-base of buildroot
   - Upgrade to buildroot 202502.9(released upstream Dec 11, 2025)
+  - Add expand-rootfs/growpart to easily resize the root partition to fill available space on sdcard/media.
   
 
 Welcome to the mythosul wiki!
