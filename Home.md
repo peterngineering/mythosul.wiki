@@ -1,7 +1,8 @@
 *In PROGRESS prior to next image releases of build42:
   - Conversion to systemd/network manager.
-  - Complete re-base of buildroot and upgrade to buildroot 202502.9(released upstream Dec 11, 2025)
-
+  - Cleanup, and complete re-base of buildroot
+  - Upgrade to buildroot 202502.9(released upstream Dec 11, 2025)
+  
 
 Welcome to the mythosul wiki!
 
