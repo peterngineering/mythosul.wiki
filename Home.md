@@ -2,7 +2,7 @@ Welcome to the mythosul wiki!
 
 What is mythosul?
 
-A 32bit MythTV OS UltraLite Embedded Appliance.
+At this time, primarily a  32bit MythTV OS UltraLite Embedded Appliance.
 
 Currently: 
 * This is intended to be used like an appliance not as a full OS with a compiler and continuous packaging updates.
@@ -28,6 +28,4 @@ Many options have not been tested and are still improving with each new build te
 **These builds are for my amusement and testing/learning and no warranty is given or implied.** 
 *You may ask for a feature or improvement but I may not be able to provide all and may refer you to build your own and test in order for me to implement it first, if its complex.*
 *It's very likely a DYI/rebuilder will run into a trivial situation they want option X from mythtv and it doesn't work right because I didnt test that, let me know which those you find and I will include/patch those fixes into this with little fuss.*
-
-
 
