@@ -1,9 +1,16 @@
 *In PROGRESS prior to next image releases of build42:
+## MAJOR REWORK ##
   - Conversion to systemd/network manager.
   - Cleanup, and complete re-base of buildroot
   - Upgrade to buildroot 202502.9(released upstream Dec 11, 2025)
-  - Add expand-rootfs/growpart to easily resize the root partition to fill available space on sdcard/media.
-  
+  - Add rootfs-expand/growpart to easily resize the root partition to fill available space on sdcard/media.
+       *If you have a larger SDCARD and would like to try mythbackend(server) consider using the space for a /var/lib/mythtv mount, if you 
+           use XFS for it be sure to re-enable the xfs systemd unit "xfs_scrub_all.timer", see the script "post-build.sh" for services that
+               are disabled by default.
+  - Add binary for btop
+  - Add python3 bindings
+  - Upgrade to GCC14.x
+
 
 Welcome to the mythosul wiki!
 
