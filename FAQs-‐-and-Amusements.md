@@ -1,6 +1,6 @@
 ***
 
-Q. How are you doing this on your own, are you a computer scientist?
+Q. How are you doing this on your own, are you a computer scientist or some other type of genius?
  - A. Trial and error+ experimentation, repeat. I'm not a computer scientist or genius.
 
 _**Genius is 1% talent and 99% percent hard work. Albert Einstein**_
