@@ -12,6 +12,11 @@
   - Upgrade to GCC14.x
 
 
+***
+[See the Wiki QuickStart](https://github.com/peterngineering/mythosul/wiki/Quick-Start)
+***
+
+
 Welcome to the mythosul wiki!
 
 What is mythosul?
