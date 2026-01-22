@@ -12,6 +12,7 @@ This being said, if your a diehard for version's 33/34 cause your distro only ha
 
 ***
 
-Q. I see only version X and Y to download. How about all the other hardware? Why did you not just leave their configs in?
+Q. I see only version X and Y to download. How about all the other hardware? 
 
-A. I would prefer to put in configs and board support as I build them or preferably after others have built them then request I merge them in.
+A. The only SBC hardware I have are RPi's and an older Asus Tinkerboard. Your welcome to use the changes from those and rebuild
+for hardware you have. If you can show you have a working result, send me your  configs/changes and  I would be glad to review your change request and include your modifications in this project. Once we have reasonable mutual understandings and working cooperation, I could give you membership in the project, if you would like.
