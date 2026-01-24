@@ -19,7 +19,7 @@ Q. How are you doing this on your own, are you a computer scientist? Is is not e
 - Open Source Developers often shy away from projects with 'unknowns' out of feel of 'community' backlash.
 As if they would hate to make some error or that it could ruin their careers 'evidently' if they sign on to something that  is not 100% popular or pre-approved.
 
-### Open Source is very political and intellectualism and ego's are quite a hoot! 
+### Open Source is very political.Intellectualism and ego's are quite a hoot! 
 - It's like splinter groups of 'nerds gone wild'.
 - Checkout distrowatch.com for the documented list of distros.
 Good luck trying to get them to agree on much except they agree they need Linus's kernel. 
