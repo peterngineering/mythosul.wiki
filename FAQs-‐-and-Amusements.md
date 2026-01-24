@@ -32,7 +32,7 @@ types of nerds, genius's , promoters, zealots, wanna-a-Be's, know-it-all's, and 
    Try not to let the negative's get you down, many/most are intellectuals with ego's. This is just how competition often works. Even after the social revolution(still going on). They are not feeding the hungry, but yet feeding themselves, all the while 'collaborating with like minded individuals. 
 
 
-### Finding a 'like minded individual' is a very slow touchy process. Think of it like 'puberty' but with software nerds applied liberally. :)
+### Finding a 'like minded individual' is a very slow touchy process. Think of it like 'puberty' but with software & nerds applied liberally. :)
 
 
 
