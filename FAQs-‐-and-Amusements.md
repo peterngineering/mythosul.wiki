@@ -7,6 +7,7 @@ Q. How are you doing this on your own, are you a computer scientist? Is is not e
 - I'm open to collaboration. It's hard to be noticed and get attention on individual projects. 
 
 - Interest seems to be low on my projects, which doesn't surprise me that much given the sheer number of github projects.
+
 Q. Why not build 64bit releases for the rpi3/4/5?
 
  - A. Those are 32/64bit capable units. The videocore hardware is still 32bit, for the purposes of this project it is simpler to keep all in sync at 32bit until a 64 GPU is released, perhaps rpi6/7 ??
