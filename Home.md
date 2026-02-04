@@ -1,15 +1,25 @@
 *In PROGRESS prior to next image releases of build42:
 ## MAJOR REWORK ##
-  - Conversion to systemd/network manager.
+  - Conversion of all to systemd/network manager, almost completed.
+  - Testing of backend usage.
   - Cleanup, and complete re-base of buildroot
-  - Upgrade to buildroot 202502.9(released upstream Dec 11, 2025)
-  - Add rootfs-expand/growpart to easily resize the root partition to fill available space on sdcard/media.
+  - Upgraded to buildroot 202502.9(released upstream Dec 11, 2025)
+  - Added rootfs-expand/growpart to easily resize the root partition to fill available space on sdcard/media.
        *If you have a larger SDCARD and would like to try mythbackend(server) consider using the space for a /var/lib/mythtv mount, if you 
            use XFS for it be sure to re-enable the xfs systemd unit "xfs_scrub_all.timer", see the script "post-build.sh" for services that
                are disabled by default.
-  - Add binary for btop
-  - Add python3 bindings
-  - Upgrade to GCC14.x
+  - Added binary for btop, may come back to this and build a source pkg later, but I wanted to get this in quickly for upcoming release build42.
+  - Added perl support for mythdb backups perl scripts
+  - Added python3 support to images
+  - Upgraded toolchain: binutils, GCC14.x
+  - Added generic pc_x86_64-efi-defconfig, (creates disk image that can run from usb) 
+          *only tested on a few older machines. I can add more drivers on request. Have not tested my x86_64 image in qemu/kvm yet, but some kernel support is enabled for it.
+
+All these changes will be in the next upcoming releases for build42, still have retest the raspberry pi's and sync up the asus tinkerboad configurations. Also want to include a generic arm64/aarch64 config/build for testing & potential use on qemu/kvm/utm.
+
+
+
+*** For the next release build43(late spring/summer),  I hope to make more progress with mythplugins. I have hacked in a working version previously, but nothing proper still close to ready.
 
 
 ***
@@ -21,7 +31,9 @@ Welcome to the mythosul wiki!
 
 What is mythosul?
 
-At this time, primarily a  32bit MythTV OS UltraLite Embedded Appliance.
+At this time, primarily a  32bit MythTV OS UltraLite Embedded Appliance for raspberrypi 0/2/3/4 and asus-tinkerboard(original)
+
+  *Recently, added a generic pc_x86_64_efi into testing, as well as preliminary support for qemu. 
 
 Currently: 
 * This is intended to be used like an appliance not as a full OS with a compiler and continuous packaging updates.
