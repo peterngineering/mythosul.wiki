@@ -1,4 +1,4 @@
-## built 42 MAJOR REWORK ##
+## build 42 MAJOR REWORK ##
   - Conversion of to systemd/network manager
   - release lineup changes
     * Only 'pc-x86_64_efi generic/rpi0w/rpi2/rpi3/rpi4' currently being built and released(plus rpi5 later)
