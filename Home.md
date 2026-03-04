@@ -1,4 +1,3 @@
-*In PROGRESS prior to next image releases of build42:
 ## MAJOR REWORK ##
   - Conversion of to systemd/network manager, almost completed.
   - Testing of backend usage.
