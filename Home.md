@@ -9,10 +9,10 @@
   - Cleanup, and complete re-base of buildroot
   - Upgraded to buildroot 202502.9(released upstream Dec 11, 2025)
   - Added rootfs-expand/growpart to easily resize the root partition to fill available space on sdcard/media.
-  - Added binary for btop, may come back to this and build a source pkg late
+  - Added binary only package for btop
   - Added basic perl support for mythdb backups perl scripts to work
   - Upgraded toolchain: binutils, GCC14.x
-  - Added generic pc_x86_64-efi-defconfig, (creates disk image that can run from usb) 
+  - Added generic pc_x86_64-efi-defconfig, (creates disk image that can run from usb and optionally be installed with dd) 
           * This configuration will have a larger software feature set than what is on the SBC's 
           * only tested on a few older machines. I can add more drivers on request. 
           * Have not tested my x86_64 image in qemu/kvm yet, but some kernel support is enabled for it.
