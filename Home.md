@@ -4,6 +4,7 @@
   - Testing of backend usage.
   - Cleanup, and complete re-base of buildroot
   - Upgraded to buildroot 202502.9(released upstream Dec 11, 2025)
+  - most of these changes are in the pc_x86_64_efi_defconfig and testing now with the other configs
   - Added rootfs-expand/growpart to easily resize the root partition to fill available space on sdcard/media.
        *If you have a larger SDCARD and would like to try mythbackend(server) consider using the space for a /var/lib/mythtv mount, if you 
            use XFS for it be sure to re-enable the xfs systemd unit "xfs_scrub_all.timer", see the script "post-build.sh" for services that
@@ -14,10 +15,6 @@
   - Upgraded toolchain: binutils, GCC14.x
   - Added generic pc_x86_64-efi-defconfig, (creates disk image that can run from usb) 
           *only tested on a few older machines. I can add more drivers on request. Have not tested my x86_64 image in qemu/kvm yet, but some kernel support is enabled for it.
-
-All these changes will be in the next upcoming releases for build42, still have retest the raspberry pi's and sync up the asus tinkerboad configurations. Also want to include a generic arm64/aarch64 config/build for testing & potential use on qemu/kvm/utm.
-
-
 
 *** For the next release build43(late spring/summer),  I hope to make more progress with mythplugins. I have hacked in a working version previously, but nothing proper still close to ready.
 
