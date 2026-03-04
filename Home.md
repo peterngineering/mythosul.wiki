@@ -1,6 +1,6 @@
 *In PROGRESS prior to next image releases of build42:
 ## MAJOR REWORK ##
-  - Conversion of all to systemd/network manager, almost completed.
+  - Conversion of all to systemd/network manager, almost completed.The rework of the tinkerboard is still behind.
   - Testing of backend usage.
   - Cleanup, and complete re-base of buildroot
   - Upgraded to buildroot 202502.9(released upstream Dec 11, 2025)
