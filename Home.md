@@ -1,6 +1,6 @@
 *In PROGRESS prior to next image releases of build42:
 ## MAJOR REWORK ##
-  - Conversion of all to systemd/network manager, almost completed.The rework of the tinkerboard is still behind.
+  - Conversion of to systemd/network manager, almost completed.
   - Testing of backend usage.
   - Cleanup, and complete re-base of buildroot
   - Upgraded to buildroot 202502.9(released upstream Dec 11, 2025)
@@ -10,13 +10,20 @@
            use XFS for it be sure to re-enable the xfs systemd unit "xfs_scrub_all.timer", see the script "post-build.sh" for services that
                are disabled by default.
   - Added binary for btop, may come back to this and build a source pkg later, but I wanted to get this in quickly for upcoming release build42.
-  - Added perl support for mythdb backups perl scripts
-  - Added python3 support to images
+  - Added basic perl support for mythdb backups perl scripts to work
   - Upgraded toolchain: binutils, GCC14.x
   - Added generic pc_x86_64-efi-defconfig, (creates disk image that can run from usb) 
+          * This configuration will have a larger software feature set than what is on the SBC's 
           *only tested on a few older machines. I can add more drivers on request. Have not tested my x86_64 image in qemu/kvm yet, but some kernel support is enabled for it.
 
-*** For the next release build43(late spring/summer),  I hope to make more progress with mythplugins. I have hacked in a working version previously, but nothing proper still close to ready.
+
+TODO for build43:
+*** For the next release build43(late spring/summer)
+  - finish rpi0/rpi0w resync with rpi2/3
+  - finish/rework of the tinkerboard
+  - finish rpi4, add vulkan, considering moving to 64bit on this and dropping 32bit for rpi4 and above.
+  - testing addition of python3 support to images
+  I hope to make more progress with mythplugins. I have hacked in a working version previously, but nothing proper still close to ready.
 
 
 ***
