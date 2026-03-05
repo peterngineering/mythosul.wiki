@@ -1,30 +1,9 @@
-## build 42 MAJOR REWORK ##
-  - Conversion of to systemd/network manager
-  - release lineup changes
-    * Only 'pc-x86_64_efi generic/rpi0w/rpi2/rpi3/rpi4' currently being built and released(plus rpi5 later)
-      * 32bit will be maintained up to rpi3 compatible models, 4 and above will be 64bit with vulkan enabled.
-   - more testing of usage as backend done with some tweaks.
-  - rpi4, convert from 32bit to 64bit, add vulkan.
-  - remove tinkerboard from release lineup.
-  - Cleanup, and complete re-base of buildroot
-  - Upgraded to buildroot 202502.9(released upstream Dec 11, 2025)
-  - Added rootfs-expand/growpart to easily resize the root partition to fill available space on sdcard/media.
-  - Added binary only package for btop
-  - Added basic perl support for mythdb backups perl scripts to work
-  - Upgraded toolchain: binutils, GCC14.x
-  - Added generic pc_x86_64-efi-defconfig, (creates disk image that can run from usb and optionally be installed with dd) 
-          * This configuration will have a larger software feature set than what is on the SBC's 
-          * only tested on a few older machines. I can add more drivers on request. 
-          * Have not tested my x86_64 image in qemu/kvm yet, but some kernel support is enabled for it.
-
-
-TODO for build43:
-*** For the next release build43(late spring/summer)
-  - testing addition of python3 support to images
+## TODO for build43:
+### For the next release build43(eta: late summer or fall)
   - Continue adding more perl packages to make progress in preparation for mythplugin inclusion. 
+  - testing addition of python3 support to images
 
 
-***
 ***
       
 
